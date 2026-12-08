@@ -8,49 +8,156 @@ import capCatalogo from '../img/captura-catalogo.png'
 import capSimef from '../img/img_2023.jpeg'
 import capHilos from '../img/inicio_hilos.png'
 import capParking from '../img/captura_estacionamiento.png'
+import javaLogo from '../img/tk.png'
+import htmlLogo from '../img/htt.png'
+import cssLogo from '../img/cs.png'
+import javascriptLogo from '../img/js.png'
+import gitLogo from '../img/gitt.png'
+import githubLogo from '../img/github.png'
+import pythonLogo from '../img/py.png'
+import reactLogo from '../img/react.png'
+import databaseLogo from '../img/db.png'
+import bootstrapLogo from '../img/boostrap.jfif'
+
+const cvUrl = 'https://drive.google.com/file/d/19qPFqmzkky8-eCKnoIogg9KpHGRautDI/view?usp=drive_link'
+const cvPreviewUrl = 'https://drive.google.com/file/d/19qPFqmzkky8-eCKnoIogg9KpHGRautDI/preview'
+const cvDownloadUrl = 'https://drive.google.com/uc?export=download&id=19qPFqmzkky8-eCKnoIogg9KpHGRautDI'
+const githubUrl = 'https://github.com/ridermanriquecueto'
+const linkedInUrl = 'https://linkedin.com/in/rider-manrique/'
 
 const projects = [
-  { number: '01', type: 'Plataforma integral', title: 'TalentCircle', description: 'Monitoreo de comunidades tecnológicas, análisis de rendimiento semanal y generación de contenido con Inteligencia Artificial.', technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Gemini API', 'React'], link: 'https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development', featured: true },
-  { number: '02', type: 'E-commerce + Dashboard', title: 'Mundo Limpieza 526', description: 'Catálogo dinámico, stock en tiempo real, pedidos y panel de administración para una distribuidora.', technologies: ['Python', 'Django', 'PostgreSQL', 'WhatsApp API'], link: 'https://github.com/ridermanriquecueto/tienda-limpieza.git', live: 'https://mundolimpieza526.pythonanywhere.com/', image: capMundoInicio },
-  { number: '03', type: 'Gestión + Auditoría', title: 'Stock & Auditoría', description: 'Panel de inventario con monitoreo de IP, seguimiento de movimientos y registros de auditoría.', technologies: ['Python', 'Flask', 'SQLite', 'Bootstrap'], link: 'https://github.com/ridermanriquecueto/shopping-ropa.git', live: 'https://tinyurl.com/indumentaria-popys', image: capStock },
-  { number: '04', type: 'E-commerce', title: 'SportRyder', description: 'Carrito, catálogo, gestión de productos y proceso de compra en una interfaz responsive.', technologies: ['Java', 'Spring Boot', 'HTML', 'CSS', 'JavaScript'], link: 'https://github.com/ridermanriquecueto/lenceria-online.git', image: capSport },
-  { number: '05', type: 'E-commerce', title: 'Tienda de Ropa', description: 'Aplicación Django para administrar y vender productos de indumentaria.', technologies: ['Python', 'Django', 'Bootstrap', 'SQLite'], link: 'https://github.com/ridermanriquecueto/fashion-store.git', image: capCatalogo },
-  { number: '06', type: 'Sistema académico', title: 'SIMEF', description: 'Gestión de inscripciones a materias y exámenes finales de un instituto.', technologies: ['Django', 'MySQL', 'JavaScript', 'Bootstrap'], link: 'https://github.com/ridermanriquecueto/Instituto_210', image: capSimef },
-  { number: '07', type: 'E-commerce', title: 'Casa de Hilos', description: 'Catálogo y carrito para la venta online de hilos y repuestos.', technologies: ['Python', 'Django', 'HTML', 'CSS'], image: capHilos },
-  { number: '08', type: 'Aplicación de gestión', title: 'Estacionamiento', description: 'Gestión de reservas y control de espacios con interfaz responsive.', technologies: ['HTML', 'CSS', 'JavaScript'], image: capParking },
+  {
+    number: '09',
+    type: 'No Country · Proyecto colaborativo · Scrum',
+    title: 'RepuSense – Radar de reputación y prospección inteligente con IA',
+    description: 'Plataforma para buscar negocios, analizar su reputación online mediante inteligencia artificial y detectar oportunidades comerciales. Desarrollado en equipo bajo metodología Scrum. Mi rol fue Full Stack Developer (Frontend y Backend), con especial interés en seguir creciendo profesionalmente en desarrollo backend.',
+    technologies: ['Java', 'Spring Boot', 'React', 'PostgreSQL', 'Python', 'Gemini AI'],
+    live: 'https://s10-26-equipo7.onrender.com/',
+    liveLabel: 'Ver aplicación',
+    demoLink: 'https://www.youtube.com/watch?v=lUOLQnGBxfI',
+    demoLabel: 'Ver demostración',
+    featured: true,
+    highlighted: true,
+  },
+  {
+    number: '01',
+    type: 'Plataforma integral',
+    title: 'TalentCircle',
+    description: 'Monitoreo de comunidades tecnológicas, análisis de rendimiento semanal y generación de contenido con Inteligencia Artificial.',
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Gemini API', 'React'],
+    link: 'https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development',
+    featured: true,
+  },
+  {
+    number: '02',
+    type: 'E-commerce + Dashboard',
+    title: 'Mundo Limpieza 526',
+    description: 'Catálogo dinámico, stock en tiempo real, pedidos y panel de administración para una distribuidora.',
+    technologies: ['Python', 'Django', 'PostgreSQL', 'WhatsApp API'],
+    link: 'https://github.com/ridermanriquecueto/tienda-limpieza.git',
+    live: 'https://mundolimpieza526.pythonanywhere.com/',
+    image: capMundoInicio,
+  },
+  {
+    number: '03',
+    type: 'Gestión + Auditoría',
+    title: 'Stock & Auditoría',
+    description: 'Panel de inventario con monitoreo de IP, seguimiento de movimientos y registros de auditoría.',
+    technologies: ['Python', 'Flask', 'SQLite', 'Bootstrap'],
+    link: 'https://github.com/ridermanriquecueto/shopping-ropa.git',
+    live: 'https://tinyurl.com/indumentaria-popys',
+    image: capStock,
+  },
+  {
+    number: '04',
+    type: 'E-commerce',
+    title: 'SportRyder',
+    description: 'Carrito, catálogo, gestión de productos y proceso de compra en una interfaz responsive.',
+    technologies: ['Java', 'Spring Boot', 'HTML', 'CSS', 'JavaScript'],
+    link: 'https://github.com/ridermanriquecueto/lenceria-online.git',
+    image: capSport,
+  },
+  {
+    number: '05',
+    type: 'E-commerce',
+    title: 'Tienda de Ropa',
+    description: 'Aplicación Django para administrar y vender productos de indumentaria.',
+    technologies: ['Python', 'Django', 'Bootstrap', 'SQLite'],
+    link: 'https://github.com/ridermanriquecueto/fashion-store.git',
+    image: capCatalogo,
+  },
+  {
+    number: '06',
+    type: 'Sistema académico',
+    title: 'SIMEF',
+    description: 'Gestión de inscripciones a materias y exámenes finales de un instituto.',
+    technologies: ['Django', 'MySQL', 'JavaScript', 'Bootstrap'],
+    link: 'https://github.com/ridermanriquecueto/Instituto_210',
+    image: capSimef,
+  },
+  {
+    number: '07',
+    type: 'E-commerce',
+    title: 'Casa de Hilos',
+    description: 'Catálogo y carrito para la venta online de hilos y repuestos.',
+    technologies: ['Python', 'Django', 'HTML', 'CSS'],
+    image: capHilos,
+  },
+  {
+    number: '08',
+    type: 'Aplicación de gestión',
+    title: 'Estacionamiento',
+    description: 'Gestión de reservas y control de espacios con interfaz responsive.',
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    image: capParking,
+  },
 ]
 
 const skillGroups = [
-  { label: 'Backend', items: ['Java', 'Spring Boot', 'Spring Security', 'Python', 'Django', 'Flask', 'Node.js', 'Micronaut', 'Go', 'APIs REST'] },
-  { label: 'Datos', items: ['PostgreSQL', 'MySQL', 'SQLite', 'Modelado de datos'] },
-  { label: 'DevOps', items: ['Git', 'GitHub', 'Docker', 'Postman', 'IntelliJ IDEA', 'VS Code'] },
-  { label: 'Frontend', items: ['React', 'HTML5', 'CSS3', 'JavaScript', 'Bootstrap'] },
+  {
+    label: 'Backend',
+    description: 'Aplicaciones, servicios y lógica de negocio.',
+    items: ['Java 21', 'Spring Boot', 'Spring Data JPA', 'Spring Security', 'Python', 'Django', 'Flask', 'Node.js', 'Micronaut', 'Go', 'APIs REST'],
+  },
+  {
+    label: 'Frontend',
+    description: 'Interfaces web y experiencia de usuario.',
+    items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'],
+  },
+  {
+    label: 'Bases de datos',
+    description: 'Persistencia y modelado de información.',
+    items: ['PostgreSQL', 'MySQL', 'SQLite'],
+  },
+  {
+    label: 'Herramientas',
+    description: 'Flujo de trabajo, calidad y despliegue.',
+    items: ['Git', 'GitHub', 'Docker', 'Maven', 'Postman', 'Jira', 'Render', 'VS Code', 'IntelliJ IDEA'],
+  },
+  {
+    label: 'Integraciones',
+    description: 'Servicios y capacidades conectadas.',
+    items: ['APIs REST', 'Google Maps API', 'Gemini AI'],
+  },
 ]
 
-const codeFacilitoCredential = (id) => `https://codigofacilito.com/certificates/${id}`
-const certifications = [
-  { date: 'Jul. 2026', title: 'React JS', institution: 'Ministerio de Educación GCBA', group: 'Vigentes', link: 'https://buenosaires.gob.ar/educacion', detail: 'Certificación en React JS para desarrollo frontend y aplicaciones web modernas.' },
-  { date: 'Dic. 2025', title: 'Back-End / Node JS', institution: 'Ministerio de Educación GCBA', group: 'Vigentes', link: 'https://buenosaires.gob.ar/educacion', detail: 'Certificación en desarrollo backend con Node.js.' },
-  { date: 'Jul. 2025', title: 'Back-End / Java', institution: 'Ministerio de Educación GCBA', group: 'Vigentes', link: 'https://buenosaires.gob.ar/educacion', detail: 'Certificación en desarrollo backend con Java.' },
-  { date: 'Dic. 2024', title: 'Front-End JS', institution: 'Ministerio de Educación GCBA', group: 'Vigentes', link: 'https://buenosaires.gob.ar/educacion', image: 'CER_FRONTEND.png' },
-  { date: 'Ago. 2023', title: 'Desarrollo Web Front End', institution: 'Código Pa’Lante · EIDOS Global y Accenture', group: 'Formación complementaria', link: 'https://www.eidosglobal.org/' },
-  { date: 'Ago. 2023', title: 'Curso de GraphQL', institution: 'AD+ (Ademass Training Development)', group: 'Formación complementaria', link: 'https://www.ademass.com/' },
-  { date: 'Ago. 2023', title: 'Curso de Git y GitHub', institution: 'ADEMÁS (AD+)', group: 'Formación complementaria', link: 'https://www.ademass.com/' },
-  { date: 'Ago. 2023', title: 'Curso de React con Firebase', institution: 'Código Facilito', group: 'Formación complementaria', link: 'https://codigofacilito.com/' },
-  { date: 'Jul. 2023', title: 'Curso Profesional de Angular', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('5bbf0e13-fd8a-4e13-b617-bb48d4e6ae70') },
-  { date: 'Jul. 2023', title: 'Curso Profesional de Deploy en Servidores', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('28a4f8f5-5da1-4a7f-9d0f-522b0d9e615e') },
-  { date: 'Jul. 2023', title: 'Curso Profesional de Backend', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('faf992b7-b095-446a-985a-c4bd044ebd2a') },
-  { date: 'Jun. 2023', title: 'Curso Profesional de JAVA', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('sYNrOxTbyTzFl83p9skpGFcsPbGqVhVyqB2uKGE') },
-  { date: 'Jun. 2023', title: 'Curso de Django + Amazon S3', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('9bec3a7c-94b3-43df-b014-9bf91c9b5ba5') },
-  { date: 'Jun. 2023', title: 'Curso Profesional de Desarrollo Web', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('orJZqlnbJNx99himC2rSz3q5a8DAzML_PE') },
-  { date: 'Jun. 2023', title: 'Curso profesional de Go', institution: 'Código Facilito', group: 'Formación complementaria', link: 'https://codigofacilito.com/' },
-  { date: 'May. 2023', title: 'Curso profesional de Python', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('06hiKgNw_JQh0zOYJV3JVV72TpzfeGtk0') },
-  { date: 'Jun. 2022', title: 'Curso de Programación Orientada a Objetos', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('1eskjPZoYESOT2wfpvTH7jI7YhHr4_TADbFg') },
-  { date: 'Jun. 2022', title: 'Curso Profesional de Base de Datos', institution: 'Código Facilito', group: 'Formación complementaria', link: codeFacilitoCredential('8eecc9a0-1bbf-4e83-9776-87f3fab52c58') },
-  { date: 'Ene. 2022 · vence Ene. 2033', title: 'Curso Profesional de React', institution: 'Código Facilito', group: 'Vigentes', link: codeFacilitoCredential('xgTOgi1RPJzsXlq25CN8Mm_cMcDdNfyD8') },
-  { date: 'Nov. 2024', title: 'Consumo de API REST con JavaScript', institution: 'Platzi', group: 'Caducados', link: 'https://platzi.com/', detail: 'Curso enfocado en la integración y consumo de servicios REST desde JavaScript.' },
-  { date: 'Ago. 2021', title: 'Curso de HTML5', institution: 'AD+ (Ademass Training Development)', group: 'Caducados', link: 'https://www.ademass.com/' },
-]
+const techLogos = {
+  'Java 21': javaLogo,
+  Java: javaLogo,
+  Python: pythonLogo,
+  React: reactLogo,
+  HTML5: htmlLogo,
+  HTML: htmlLogo,
+  CSS3: cssLogo,
+  CSS: cssLogo,
+  JavaScript: javascriptLogo,
+  Git: gitLogo,
+  GitHub: githubLogo,
+  PostgreSQL: databaseLogo,
+  MySQL: databaseLogo,
+  SQLite: databaseLogo,
+  Bootstrap: bootstrapLogo,
+}
 
 const certificationGroups = [
   {
@@ -58,8 +165,8 @@ const certificationGroups = [
     items: [
       { title: 'Back-End / Java', institution: 'Ministerio de Educación GCBA', year: '2025', link: 'https://buenosaires.gob.ar/educacion' },
       { title: 'Back-End / Node JS', institution: 'Ministerio de Educación GCBA', year: '2025', link: 'https://buenosaires.gob.ar/educacion' },
-      { title: 'Curso Profesional de Backend & Java', institution: 'Código Facilito', year: '2023', link: codeFacilitoCredential('sYNrOxTbyTzFl83p9skpGFcsPbGqVhVyqB2uKGE') },
-      { title: 'Curso Profesional de Python & Django + S3', institution: 'Código Facilito', year: '2023', link: codeFacilitoCredential('9bec3a7c-94b3-43df-b014-9bf91c9b5ba5') },
+      { title: 'Curso Profesional de Backend & Java', institution: 'Código Facilito', year: '2023', link: 'https://codigofacilito.com/certificates/sYNrOxTbyTzFl83p9skpGFcsPbGqVhVyqB2uKGE' },
+      { title: 'Curso Profesional de Python & Django + S3', institution: 'Código Facilito', year: '2023', link: 'https://codigofacilito.com/certificates/9bec3a7c-94b3-43df-b014-9bf91c9b5ba5' },
       { title: 'Curso profesional de Go', institution: 'Código Facilito', year: '2023', link: 'https://codigofacilito.com/' },
     ],
   },
@@ -69,60 +176,554 @@ const certificationGroups = [
       { title: 'React JS', institution: 'Ministerio de Educación GCBA', year: '2026', link: 'https://buenosaires.gob.ar/educacion' },
       { title: 'Front-End JS', institution: 'Ministerio de Educación GCBA', year: '2024', link: 'https://buenosaires.gob.ar/educacion' },
       { title: 'Curso Profesional de React & Firebase', institution: 'Código Facilito', link: 'https://codigofacilito.com/' },
-      { title: 'Curso Profesional de Angular', institution: 'Código Facilito', year: '2023', link: codeFacilitoCredential('5bbf0e13-fd8a-4e13-b617-bb48d4e6ae70') },
+      { title: 'Curso Profesional de Angular', institution: 'Código Facilito', year: '2023', link: 'https://codigofacilito.com/certificates/5bbf0e13-fd8a-4e13-b617-bb48d4e6ae70' },
       { title: 'Desarrollo Web Front End', institution: 'EIDOS Global & Accenture', year: '2023', link: 'https://www.eidosglobal.org/' },
     ],
   },
   {
     title: 'Bases de Datos, DevOps & Arquitectura',
     items: [
-      { title: 'Curso Profesional de Base de Datos', institution: 'Código Facilito', year: '2022', link: codeFacilitoCredential('8eecc9a0-1bbf-4e83-9776-87f3fab52c58') },
-      { title: 'Curso Profesional de Deploy en Servidores', institution: 'Código Facilito', year: '2023', link: codeFacilitoCredential('28a4f8f5-5da1-4a7f-9d0f-522b0d9e615e') },
+      { title: 'Curso Profesional de Base de Datos', institution: 'Código Facilito', year: '2022', link: 'https://codigofacilito.com/certificates/8eecc9a0-1bbf-4e83-9776-87f3fab52c58' },
+      { title: 'Curso Profesional de Deploy en Servidores', institution: 'Código Facilito', year: '2023', link: 'https://codigofacilito.com/certificates/28a4f8f5-5da1-4a7f-9d0f-522b0d9e615e' },
       { title: 'Curso de Git y GitHub', institution: 'ADEMÁS', year: '2023', link: 'https://www.ademass.com/' },
       { title: 'Curso de GraphQL & POO', institution: 'Código Facilito', link: 'https://codigofacilito.com/' },
     ],
   },
 ]
 
-const Arrow = () => <span aria-hidden="true">↗</span>
+const featuredProjects = [
+  {
+    number: '01',
+    label: 'TalentCircle · Plataforma integral',
+    title: <>TalentCircle:<br /><span>datos que activan.</span></>,
+    description: 'Plataforma web para automatizar el monitoreo de comunidades tecnológicas, centralizar datos de rendimiento y generar borradores de contenido optimizados mediante Gemini API.',
+    details: 'Desarrollado con metodología Scrum. Mi rol combinó Project Management y Backend Development.',
+    technologies: ['Spring Boot', 'REST API', 'PostgreSQL', 'Gemini API'],
+    metrics: [['IA', 'contenido asistido'], ['API', 'arquitectura REST'], ['MVP', 'listo para producción']],
+    link: 'https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development',
+    linkLabel: 'GitHub',
+  },
+  {
+    number: '02',
+    label: 'CAPACIA · Infrastructure & PDF API',
+    title: <>CAPACIA:<br /><span>infraestructura con datos.</span></>,
+    description: 'Aplicación para la industria de Data Centers con reporte de industria, calculadora de estimación y benchmark de madurez.',
+    details: [
+      'Backend Developer en Java, Spring Boot y PostgreSQL.',
+      'Desarrollo de APIs REST, lógica de negocio y generación de reportes institucionales en PDF.',
+      'Configuración del backend en Render, variables de entorno y conexión con la base de datos en producción.',
+    ],
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Render'],
+    metrics: [['PDF', 'reportes automáticos'], ['API', 'servicios REST'], ['MVP', 'en producción']],
+    link: 'https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72',
+    linkLabel: 'GitHub',
+    live: 'https://lnkd.in/d84X2xpR',
+    liveLabel: 'MVP',
+  },
+  {
+    number: '03',
+    label: 'No Country · Panel de Datos Públicos · App BiT B2G',
+    title: <>App BiT:<br /><span>datos públicos, mejor visión.</span></>,
+    description: 'Aplicación de Business Intelligence y GovTech orientada al análisis de infraestructura, procesamiento de datos públicos y generación de reportes institucionales.',
+    details: [
+      'Backend Developer e integración de datos en la simulación No Country S06-26-Equipo 72.',
+      'Conexión y procesamiento de datasets públicos, desarrollo de endpoints y lógica de backend.',
+      'Colaboración con Backend, Frontend, QA y Project Management bajo Scrum.',
+    ],
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'REST API'],
+    metrics: [['DATA', 'datasets públicos'], ['API', 'integración REST'], ['B2G', 'GovTech & BI']],
+    link: 'https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72',
+    linkLabel: 'GitHub',
+    live: 'https://www.youtube.com/watch?v=6J1Fv5hbul0',
+    liveLabel: 'Video',
+    team: 'https://companies.nocountry.tech/simulation/team/cmq1z3ova00afi20156b11b0s',
+  },
+]
+
+const navItems = [
+  ['Inicio', 'inicio'],
+  ['Sobre mí', 'sobre-mi'],
+  ['Tecnologías', 'skills'],
+  ['Proyectos', 'proyectos'],
+  ['Educación', 'formacion'],
+  ['Currículum', 'curriculum'],
+  ['Contacto', 'contacto'],
+]
+
+function Arrow() {
+  return <span aria-hidden="true">↗</span>
+}
+
+function SocialIcon({ type }) {
+  const paths = {
+    github: 'M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.15-.02-2.08-3.2.7-3.88-1.54-3.88-1.54-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.72-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.27 1.19-3.07-.12-.29-.52-1.45.11-3.02 0 0 .97-.31 3.18 1.18.92-.26 1.9-.39 2.88-.39.98 0 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.64 1.57.24 2.73.12 3.02.74.8 1.18 1.82 1.18 3.07 0 4.41-2.69 5.38-5.25 5.66.41.36.77 1.07.77 2.16 0 1.56-.01 2.81-.01 3.19 0 .3.2.66.79.55C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-12-11.5z',
+    linkedin: 'M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V8.99h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.48v6.27zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V8.99h3.56v11.46zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z',
+  }
+
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d={paths[type]} fill="currentColor" />
+    </svg>
+  )
+}
+
+function TechBadge({ name }) {
+  const logo = techLogos[name]
+  const monogram = name.split(/[\s.]/).filter(Boolean).map((part) => part[0]).join('').slice(0, 2).toUpperCase()
+
+  return (
+    <span className="tech-badge">
+      <span className="tech-icon" aria-hidden="true">
+        {logo ? <img src={logo} alt="" loading="lazy" /> : monogram}
+      </span>
+      <span>{name}</span>
+    </span>
+  )
+}
+
+function ProjectCard({ project }) {
+  return (
+    <article className={`project-card${project.highlighted ? ' project-card-highlighted' : ''}`}>
+      <div className="project-visual">
+        {project.image
+          ? <img src={project.image} alt={`Captura de ${project.title}`} loading="lazy" />
+          : (
+            <div className="project-code">
+              <span>{project.number} / {project.featured ? 'FEATURED' : 'PROJECT'}</span>
+              <strong>{project.title.split(' – ')[0]}</strong>
+              <small>software.solution()</small>
+            </div>
+          )}
+      </div>
+      <div className="project-content">
+        <div className="project-meta">
+          <span>{project.type}</span>
+          <span className="project-index">{project.number}</span>
+        </div>
+        <h3>{project.title}</h3>
+        <p>{project.description}</p>
+        <div className="tags" aria-label="Tecnologías">
+          {project.technologies.map((technology) => <span key={technology}>{technology}</span>)}
+        </div>
+        <div className="project-links">
+          {project.live && (
+            <a className="button button-small button-primary" href={project.live} target="_blank" rel="noopener noreferrer">
+              {project.liveLabel || 'Demo'} <Arrow />
+            </a>
+          )}
+          {project.demoLink && (
+            <a className="button button-small button-ghost" href={project.demoLink} target="_blank" rel="noopener noreferrer">
+              {project.demoLabel || 'Ver demostración'} <Arrow />
+            </a>
+          )}
+          {project.link && (
+            <a className="button button-small button-ghost" href={project.link} target="_blank" rel="noopener noreferrer">
+              GitHub <Arrow />
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  )
+}
+
+function FeaturedProject({ project }) {
+  return (
+    <article className="featured-project">
+      <div className="featured-project-copy">
+        <div className="featured-project-meta">
+          <span>{project.number}</span>
+          <span>{project.label}</span>
+        </div>
+        <h2>{project.title}</h2>
+        <p>{project.description}</p>
+        {Array.isArray(project.details)
+          ? (
+            <ul className="featured-details">
+              {project.details.map((detail) => <li key={detail}>{detail}</li>)}
+            </ul>
+          )
+          : <p>{project.details}</p>}
+        <div className="featured-actions">
+          {project.live && (
+            <a className="button button-primary" href={project.live} target="_blank" rel="noopener noreferrer">
+              {project.liveLabel} <Arrow />
+            </a>
+          )}
+          <a className="button button-ghost" href={project.link} target="_blank" rel="noopener noreferrer">
+            {project.linkLabel} <Arrow />
+          </a>
+          {project.team && (
+            <a className="button button-ghost" href={project.team} target="_blank" rel="noopener noreferrer">
+              Ver equipo <Arrow />
+            </a>
+          )}
+        </div>
+      </div>
+      <div className="featured-panel">
+        <span className="featured-label">case_study / {project.label.split(' ')[0].toLowerCase()}</span>
+        <div className="pipeline">
+          {project.technologies.map((technology, index) => (
+            <React.Fragment key={technology}>
+              {index > 0 && <i aria-hidden="true">→</i>}
+              <span>{technology}</span>
+            </React.Fragment>
+          ))}
+        </div>
+        <div className="featured-metrics">
+          {project.metrics.map(([value, label]) => (
+            <div key={value}><strong>{value}</strong><small>{label}</small></div>
+          ))}
+        </div>
+      </div>
+    </article>
+  )
+}
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const [sent, setSent] = useState(false)
+  const [showBackToTop, setShowBackToTop] = useState(false)
   const [theme, setTheme] = useState(() => window.localStorage.getItem('portfolio-theme') || 'dark')
-  const nav = [['Sobre mí', 'sobre-mi'], ['Skills', 'skills'], ['Proyectos', 'proyectos'], ['Destacado', 'destacado'], ['Formación', 'formacion'], ['Contacto', 'contacto']]
 
   useEffect(() => {
     window.localStorage.setItem('portfolio-theme', theme)
   }, [theme])
 
+  useEffect(() => {
+    const revealTargets = document.querySelectorAll('main > section:not(.hero)')
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+    if (reduceMotion || !('IntersectionObserver' in window)) return undefined
+
+    revealTargets.forEach((element) => element.classList.add('reveal'))
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible')
+          observer.unobserve(entry.target)
+        }
+      })
+    }, { threshold: 0.12 })
+
+    revealTargets.forEach((element) => observer.observe(element))
+    return () => observer.disconnect()
+  }, [])
+
+  useEffect(() => {
+    const updateScrollState = () => setShowBackToTop(window.scrollY > 560)
+    updateScrollState()
+    window.addEventListener('scroll', updateScrollState, { passive: true })
+    return () => window.removeEventListener('scroll', updateScrollState)
+  }, [])
+
   const handleSubmit = (event) => {
     event.preventDefault()
-    const data = new FormData(event.currentTarget)
-    const subject = encodeURIComponent(`Contacto desde el portfolio: ${data.get('nombre')}`)
-    const body = encodeURIComponent(`Email: ${data.get('email')}\n\n${data.get('mensaje')}`)
-    window.location.href = `mailto:ridermc@gmail.com?subject=${subject}&body=${body}`
-    setSent(true)
-    event.currentTarget.reset()
+    const formData = new FormData(event.currentTarget)
+    const name = formData.get('nombre')
+    const email = formData.get('email')
+    const subject = formData.get('asunto')
+    const message = formData.get('mensaje')
+    const emailSubject = encodeURIComponent(`${subject} — contacto desde el portfolio`)
+    const emailBody = encodeURIComponent(`Nombre: ${name}\nCorreo: ${email}\n\n${message}`)
+
+    window.location.href = `mailto:ridermc@gmail.com?subject=${emailSubject}&body=${emailBody}`
   }
 
-  return <div className="site-shell" data-theme={theme}>
-    <header className="site-header"><a className="brand" href="#inicio" aria-label="Rider Manrique, inicio"><span className="brand-mark">RM</span><strong>rider<span>.</span>dev</strong></a><button className="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}><span /><span /></button><nav className={menuOpen ? 'is-open' : ''}>{nav.map(([label, id]) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>)}<a className="nav-cta" href="mailto:ridermc@gmail.com?subject=Contacto%20desde%20rider.dev">Contactar <Arrow /></a><button className="theme-toggle" type="button" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'} title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}><span aria-hidden="true">{theme === 'dark' ? '☀' : '☾'}</span><small>{theme === 'dark' ? 'Claro' : 'Oscuro'}</small></button></nav></header>
+  const handleBackToTop = () => {
+    const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+    window.scrollTo({ top: 0, behavior })
+  }
 
-    <main>
-      <section className="hero section-wrap" id="inicio"><div className="hero-copy"><p className="eyebrow"><span className="status-dot" /> Disponible para trabajar</p><h1>Rider<br /><em>Manrique</em></h1><p className="hero-role">Analista de Sistemas <span>&</span> Backend Developer</p><p className="hero-description">Construyo APIs REST, sistemas de gestión y soluciones web robustas. Trabajo con Java, Spring Boot, Python y Django para convertir necesidades reales en software claro y mantenible.</p><div className="hero-tech-list">{['Java', 'Spring Boot', 'Python', 'Django', 'PostgreSQL', 'Docker', 'React'].map((item) => <span key={item}>{item}</span>)}</div><div className="hero-actions"><a className="button button-primary" href="#proyectos">Ver proyectos <Arrow /></a><a className="button button-ghost" href="https://drive.google.com/file/d/1MOBdBj3GtJoMSWIydg1MR8X8Z_yyuDJQ/view?usp=drive_link" target="_blank" rel="noreferrer">Descargar CV <span>↓</span></a></div><a className="scroll-cue" href="#sobre-mi"><span>↓</span> scroll para conocer más</a></div><div className="hero-aside"><div className="profile-photo-wrap"><img src={riderPhoto} alt="Rider Manrique" /><div><span className="status-dot" /> La Plata, Argentina</div></div><p className="hero-note">Analizo el problema, modelo los datos y construyo la solución.</p></div></section>
+  return (
+    <div className="site-shell" data-theme={theme}>
+      <header className="site-header">
+        <a className="brand" href="#inicio" aria-label="Rider Manrique, inicio">
+          <span className="brand-mark">RM</span>
+          <span>rider<span className="brand-accent">.</span>dev</span>
+        </a>
+        <button
+          className="menu-toggle"
+          type="button"
+          aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          <span /><span /><span />
+        </button>
+        <nav id="primary-navigation" className={menuOpen ? 'is-open' : ''} aria-label="Navegación principal">
+          {navItems.map(([label, id]) => (
+            <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>
+          ))}
+          <a className="nav-cv" href={cvUrl} target="_blank" rel="noopener noreferrer">
+            Descargar CV <span aria-hidden="true">↓</span>
+          </a>
+          <button
+            className="theme-toggle"
+            type="button"
+            onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+            aria-label={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
+            title={theme === 'dark' ? 'Activar tema claro' : 'Activar tema oscuro'}
+          >
+            <span aria-hidden="true">{theme === 'dark' ? '☼' : '☾'}</span>
+            <small>{theme === 'dark' ? 'Claro' : 'Oscuro'}</small>
+          </button>
+        </nav>
+      </header>
 
-      <section className="section-wrap about-section" id="sobre-mi"><div className="section-kicker">01 / Sobre mí</div><div className="about-grid"><h2>Backend con<br /><span>visión de producto.</span></h2><div><p className="lead">Soy Rider, Técnico Superior en Análisis de Sistemas y desarrollador backend. Me gusta entender cómo funciona un negocio antes de decidir cómo debe funcionar su software.</p><p>Mi trabajo combina análisis, arquitectura, lógica de negocio y una atención especial a la trazabilidad de los datos. Aprendo construyendo y convierto cada proyecto en una oportunidad para resolver mejor.</p></div></div><div className="stats-grid"><div><strong>08</strong><span>proyectos publicados</span></div><div><strong>04</strong><span>áreas técnicas</span></div><div><strong>10+</strong><span>tecnologías</span></div><div><strong>AR</strong><span>La Plata, Argentina</span></div></div></section>
+      <main>
+        <section className="hero section-wrap" id="inicio">
+          <div className="hero-copy">
+            <p className="eyebrow"><span className="status-dot" /> Abierto a nuevas oportunidades</p>
+            <h1>Rider<br /><span>Manrique</span></h1>
+            <p className="hero-role">Analista de Sistemas <span>|</span> Backend Developer Junior</p>
+            <p className="hero-specialization">Java <i>·</i> Spring Boot <i>·</i> Python <i>·</i> REST APIs <i>·</i> PostgreSQL</p>
+            <p className="hero-description">
+              Desarrollo soluciones de software, construyendo aplicaciones y APIs orientadas al backend.
+            </p>
+            <div className="hero-actions">
+              <a className="button button-primary" href="#proyectos">Ver mis proyectos <Arrow /></a>
+              <a className="button button-ghost" href={cvUrl} target="_blank" rel="noopener noreferrer">
+                Descargar CV en PDF <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+            <div className="hero-socials" aria-label="Redes profesionales">
+              <a href={githubUrl} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <SocialIcon type="github" /><span>GitHub</span><Arrow />
+              </a>
+              <a href={linkedInUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <SocialIcon type="linkedin" /><span>LinkedIn</span><Arrow />
+              </a>
+            </div>
+          </div>
+          <div className="hero-visual">
+            <figure className="profile-photo-wrap">
+              <img src={riderPhoto} alt="Rider Manrique" />
+              <figcaption><span className="status-dot" /> La Plata, Argentina</figcaption>
+            </figure>
+            <div className="code-window" aria-label="Ilustración de código backend">
+              <div className="code-window-top"><span /><span /><span /><small>backend.java</small></div>
+              <pre><code><span className="code-muted">// soluciones orientadas al backend</span>{'\n'}<span className="code-keyword">public class</span> <span className="code-class">Developer</span> {'{'}{'\n'}  <span className="code-keyword">return</span> <span className="code-string">"APIs REST"</span>;{'\n'}  <span className="code-comment">// Java · Spring Boot</span>{'\n'}{'}'}</code></pre>
+              <div className="code-window-status"><span className="status-dot" /> servicios listos</div>
+            </div>
+          </div>
+        </section>
 
-      <section className="section-wrap projects-section" id="proyectos"><div className="section-heading"><div><div className="section-kicker">02 / Proyectos</div><h2>Una evolución<br /><span>construida.</span></h2></div><p>Desde e-commerce y paneles operativos hasta plataformas con IA, cada proyecto resuelve un problema concreto.</p></div><div className="projects-grid">{projects.map((project) => <article className="project-card" key={project.title}><div className="project-visual">{project.image ? <img src={project.image} alt={`Captura de ${project.title}`} loading="lazy" /> : <div className="project-code"><span>{project.number}</span><b>{project.featured ? 'AI + API' : 'backend.system'}</b></div>}</div><div className="project-content"><div className="project-meta"><span>{project.number} / {project.type}</span><div>{project.live && <a href={project.live} target="_blank" rel="noreferrer">Demo <Arrow /></a>}<a href={project.link} target="_blank" rel="noreferrer">GitHub <Arrow /></a></div></div><h3>{project.title}</h3><p>{project.description}</p><div className="tags">{project.technologies.map((item) => <span key={item}>{item}</span>)}</div></div></article>)}</div></section>
+        <section className="section-wrap about-section" id="sobre-mi">
+          <div className="section-kicker">01 / Sobre mí</div>
+          <div className="about-grid">
+            <div>
+              <h2>Backend con<br /><span>visión de sistema.</span></h2>
+              <p className="lead">
+                Soy Analista de Sistemas, orientado al desarrollo Backend, con experiencia práctica en proyectos académicos, freelance y colaborativos.
+              </p>
+            </div>
+            <div className="about-copy">
+              <p>
+                Trabajo con Java y Spring Boot en el desarrollo de aplicaciones y APIs REST, además de contar con conocimientos en Python, bases de datos y tecnologías frontend.
+              </p>
+              <p>
+                He participado en proyectos colaborativos utilizando metodologías ágiles como Scrum, trabajando tanto en frontend como en backend. Mi objetivo es seguir creciendo profesionalmente como Backend Developer, aportando conocimientos técnicos, capacidad de análisis y compromiso con el trabajo en equipo.
+              </p>
+            </div>
+          </div>
+          <div className="strength-grid">
+            {[
+              ['01', 'Análisis', 'Análisis y resolución de problemas.'],
+              ['02', 'APIs REST', 'Diseño e integración de servicios backend.'],
+              ['03', 'Java + Spring', 'Desarrollo de lógica y aplicaciones backend.'],
+              ['04', 'Datos', 'Integración con bases de datos relacionales.'],
+              ['05', 'Scrum', 'Trabajo colaborativo en equipos ágiles.'],
+              ['06', 'Full Stack', 'Conocimientos de frontend y backend.'],
+            ].map(([number, title, description]) => (
+              <article className="strength-card" key={number}>
+                <span>{number}</span><h3>{title}</h3><p>{description}</p>
+              </article>
+            ))}
+          </div>
+        </section>
 
-      <section className="featured-section" id="destacado"><div className="section-wrap"><div className="section-kicker">03 / Proyectos destacados</div><div className="featured-projects"><article className="featured-project"><div className="featured-project-copy"><div className="featured-project-meta"><span>01</span><span>TalentCircle · Plataforma integral</span></div><h2>TalentCircle:<br /><span>datos que activan.</span></h2><p>Plataforma web para automatizar el monitoreo de comunidades tecnológicas, centralizar datos de rendimiento y generar borradores de contenido optimizados mediante Gemini API.</p><p>Desarrollado con metodología Scrum. Mi rol combinó Project Management y Backend Development.</p><a className="button button-primary" href="https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development" target="_blank" rel="noreferrer">GitHub <Arrow /></a></div><div className="featured-panel"><span className="featured-label">case_study / talentcircle</span><div className="pipeline"><span>Spring Boot</span><i>→</i><span>REST API</span><i>→</i><span>PostgreSQL</span><i>→</i><span>Gemini API</span></div><div className="featured-metrics"><div><strong>IA</strong><small>contenido asistido</small></div><div><strong>API</strong><small>arquitectura REST</small></div><div><strong>MVP</strong><small>listo para producción</small></div></div></div></article><article className="featured-project featured-project-secondary"><div className="featured-project-copy"><div className="featured-project-meta"><span>02</span><span>CAPACIA · Infrastructure & PDF API</span></div><h2>CAPACIA:<br /><span>infraestructura con datos.</span></h2><p>Aplicación para la industria de Data Centers con reporte de industria, calculadora de estimación y benchmark de madurez.</p><ul className="featured-details"><li><strong>Mi rol:</strong> Backend Developer en Java, Spring Boot y PostgreSQL.</li><li><strong>Implementación:</strong> desarrollo de APIs REST, lógica de negocio y generación de reportes institucionales en PDF.</li><li><strong>Despliegue:</strong> configuración del backend en Render, variables de entorno y conexión con la base de datos en producción.</li></ul><div className="featured-actions"><a className="button button-primary" href="https://lnkd.in/d84X2xpR" target="_blank" rel="noreferrer">MVP <Arrow /></a><a className="button button-ghost" href="https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72" target="_blank" rel="noreferrer">GitHub <Arrow /></a></div></div><div className="featured-panel"><span className="featured-label">case_study / capacia</span><div className="pipeline"><span>Java</span><i>→</i><span>Spring Boot</span><i>→</i><span>PostgreSQL</span><i>→</i><span>Render</span></div><div className="featured-metrics"><div><strong>PDF</strong><small>reportes automáticos</small></div><div><strong>API</strong><small>servicios REST</small></div><div><strong>MVP</strong><small>en producción</small></div></div></div></article><article className="featured-project featured-project-secondary"><div className="featured-project-copy"><div className="featured-project-meta"><span>03</span><span>No Country · Panel de Datos Públicos · App BiT B2G</span></div><h2>App BiT:<br /><span>datos públicos, mejor visión.</span></h2><p>Aplicación de Business Intelligence y GovTech orientada al análisis de infraestructura, procesamiento de datos públicos y generación de reportes institucionales.</p><ul className="featured-details"><li><strong>Mi rol:</strong> Backend Developer e integración de datos en la simulación No Country S06-26-NC-Equipo 72.</li><li><strong>Integración:</strong> conexión y procesamiento de datasets públicos, desarrollo de endpoints robustos y lógica de backend.</li><li><strong>Colaboración:</strong> trabajo coordinado con Backend, Frontend, QA y Project Management bajo Scrum.</li></ul><div className="featured-actions"><a className="button button-primary" href="https://www.youtube.com/watch?v=6J1Fv5hbul0" target="_blank" rel="noreferrer">Video <Arrow /></a><a className="button button-ghost" href="https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72" target="_blank" rel="noreferrer">GitHub <Arrow /></a><a className="button button-ghost" href="https://companies.nocountry.tech/simulation/team/cmq1z3ova00afi20156b11b0s" target="_blank" rel="noreferrer">Ver equipo <Arrow /></a></div></div><div className="featured-panel"><span className="featured-label">case_study / public-data-bit-b2g</span><div className="pipeline"><span>Java</span><i>→</i><span>Spring Boot</span><i>→</i><span>PostgreSQL</span><i>→</i><span>REST API</span></div><div className="featured-metrics"><div><strong>DATA</strong><small>datasets públicos</small></div><div><strong>API</strong><small>integración REST</small></div><div><strong>B2G</strong><small>GovTech & BI</small></div></div></div></article></div></div></section>
+        <section className="section-wrap skills-section" id="skills">
+          <div className="section-heading">
+            <div>
+              <div className="section-kicker">02 / Stack tecnológico</div>
+              <h2>Tecnologías para<br /><span>construir soluciones.</span></h2>
+            </div>
+            <p>Herramientas y tecnologías de mi perfil, organizadas por área de trabajo.</p>
+          </div>
+          <div className="skills-grid">
+            {skillGroups.map((group, index) => (
+              <article className="skill-group" key={group.label}>
+                <div className="skill-group-heading">
+                  <span className="skill-number">0{index + 1}</span>
+                  <h3>{group.label}</h3>
+                </div>
+                <p>{group.description}</p>
+                <div className="skill-badges">
+                  {group.items.map((item) => <TechBadge key={item} name={item} />)}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
 
-      <section className="section-wrap skills-section" id="skills"><div className="section-kicker">04 / Stack técnico</div><div className="skills-intro"><h2>Herramientas<br /><span>para construir.</span></h2><p>Un stack práctico para crear soluciones mantenibles, conectadas y preparadas para crecer.</p></div><div className="skills-grid">{skillGroups.map((group) => <div className="skill-group" key={group.label}><h3>{group.label}</h3><ul>{group.items.map((item) => <li key={item}>{item}</li>)}</ul></div>)}</div></section>
+        <section className="section-wrap projects-section" id="proyectos">
+          <div className="section-heading">
+            <div>
+              <div className="section-kicker">03 / Proyectos</div>
+              <h2>Proyectos reales,<br /><span>soluciones concretas.</span></h2>
+            </div>
+            <p>Experiencias de desarrollo individuales y colaborativas. RepuSense, el proyecto más reciente, abre la lista.</p>
+          </div>
+          <div className="projects-grid">
+            {projects.map((project) => <ProjectCard key={project.title} project={project} />)}
+          </div>
+        </section>
 
-      <section className="section-wrap education-section" id="formacion"><div className="section-kicker">05 / Formación</div><div className="education-list"><div className="education-item"><span>01</span><div><h3>Técnico Superior en Análisis de Sistemas</h3><p>Instituto Superior de Formación Docente y Técnica N.º 210 · <strong>2021 — 2024</strong></p><small>Formación en análisis, diseño y desarrollo de sistemas, con base en datos, arquitectura de software y metodologías ágiles. Proyecto final con participación en Front-End, Back-End y configuración de servidores.</small></div><strong>2021 — 2024</strong></div><div className="education-item"><span>02</span><div><h3>Licenciatura en Informática <em>(Estudios cursados)</em></h3><p>Universidad Nacional de La Plata (UNLP) · <strong>2006 — 2009</strong></p><small>Base inicial en programación, lógica computacional, matemáticas aplicadas y fundamentos de bases de datos.</small></div><strong>2006 — 2009</strong></div></div><div className="certifications-heading"><div><span className="section-kicker">06 / Certificaciones & Formación continua</span><h3>Actualización tecnológica.</h3></div><p>Especialización técnica organizada por área.</p></div><div className="compact-certifications">{certificationGroups.map((group) => <div className="compact-certification-group" key={group.title}><h4>[ {group.title} ]</h4><ul>{group.items.map((item) => <li key={item.title}><a href={item.link} target="_blank" rel="noreferrer"><span>{item.title}</span><small>{item.institution}{item.year ? ` · ${item.year}` : ''}</small><b>↗</b></a></li>)}</ul></div>)}</div></section>
+        <section className="featured-section" id="destacado">
+          <div className="section-wrap">
+            <div className="section-kicker">04 / Experiencia en proyectos colaborativos</div>
+            <h2 className="featured-heading">Construcción en equipo,<br /><span>de la idea a la solución.</span></h2>
+            <div className="featured-projects">
+              {featuredProjects.map((project) => <FeaturedProject key={project.number} project={project} />)}
+            </div>
+          </div>
+        </section>
 
-      <section className="contact-section" id="contacto"><div className="section-wrap contact-grid"><div><div className="section-kicker">06 / Contacto</div><h2>Hablemos de<br /><span>lo próximo.</span></h2><p>Disponible para oportunidades como Analista de Sistemas, Backend Developer o proyectos donde pueda aportar desde el análisis y la construcción.</p><div className="social-links"><a href="https://github.com/ridermanriquecueto" target="_blank" rel="noreferrer"><strong>GitHub</strong><span>@ridermanriquecueto</span></a><a href="https://www.linkedin.com/in/rider-manrique-538876240/" target="_blank" rel="noreferrer"><strong>LinkedIn</strong><span>Perfil profesional</span></a><a href="mailto:ridermc@gmail.com"><strong>Email</strong><span>ridermc@gmail.com</span></a></div></div><form className="contact-form" onSubmit={handleSubmit}><label htmlFor="nombre">Nombre<input id="nombre" name="nombre" placeholder="Tu nombre" required /></label><label htmlFor="email">Email<input id="email" name="email" type="email" placeholder="tu@email.com" required /></label><label htmlFor="mensaje">Mensaje<textarea id="mensaje" name="mensaje" rows="4" placeholder="¿En qué puedo ayudarte?" required /></label><button className="button button-primary" type="submit">{sent ? 'Mensaje preparado' : 'Enviar mensaje'} <Arrow /></button></form></div></section>
-    </main><footer className="site-footer"><div className="section-wrap footer-inner"><span>© 2026 Rider Manrique</span><span>La Plata, Buenos Aires · Argentina</span><div><a href="https://github.com/ridermanriquecueto" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/rider-manrique-538876240/" target="_blank" rel="noreferrer">LinkedIn</a></div></div></footer>
-  </div>
+        <section className="section-wrap education-section" id="formacion">
+          <div className="section-kicker">05 / Formación</div>
+          <div className="education-heading">
+            <h2>Formación y<br /><span>aprendizaje continuo.</span></h2>
+            <a className="button button-ghost" href={cvUrl} target="_blank" rel="noopener noreferrer">
+              Descargar CV en PDF <Arrow />
+            </a>
+          </div>
+          <div className="education-list">
+            <article className="education-item">
+              <span className="education-year">2021 — 2024</span>
+              <div>
+                <h3>Técnico Superior en Análisis de Sistemas</h3>
+                <p>Instituto Superior de Formación Docente y Técnica N.º 210</p>
+                <small>Graduado en 2024. Formación en análisis, diseño y desarrollo de sistemas.</small>
+              </div>
+              <span className="education-status">Graduado</span>
+            </article>
+            <article className="education-item">
+              <span className="education-year">2006 — 2009</span>
+              <div>
+                <h3>Licenciatura en Informática <em>(estudios cursados)</em></h3>
+                <p>Universidad Nacional de La Plata (UNLP)</p>
+              </div>
+              <span className="education-status">Estudios cursados</span>
+            </article>
+          </div>
+          <div className="certifications-heading">
+            <div>
+              <span className="section-kicker">Formación complementaria</span>
+              <h3>Certificaciones y cursos</h3>
+            </div>
+            <p>Recorrido de formación tecnológica.</p>
+          </div>
+          <div className="certifications-grid">
+            {certificationGroups.map((group) => (
+              <article className="certification-group" key={group.title}>
+                <h4>{group.title}</h4>
+                <ul>
+                  {group.items.map((item) => (
+                    <li key={item.title}>
+                      <a href={item.link} target="_blank" rel="noopener noreferrer">
+                        <span>{item.title}</span>
+                        <small>{item.institution}{item.year ? ` · ${item.year}` : ''}</small>
+                        <b aria-hidden="true">↗</b>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="section-wrap curriculum-section" id="curriculum">
+          <div className="section-kicker">06 / Currículum</div>
+          <div className="curriculum-heading">
+            <div>
+              <h2>Mi perfil<br /><span>profesional.</span></h2>
+              <p>Experiencia, formación y tecnologías en un solo lugar.</p>
+            </div>
+            <div className="curriculum-actions">
+              <a className="button button-primary" href={cvUrl} target="_blank" rel="noopener noreferrer">
+                VER CV COMPLETO <Arrow />
+              </a>
+              <a className="button button-ghost" href={cvDownloadUrl} target="_blank" rel="noopener noreferrer">
+                DESCARGAR CV <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </div>
+          <div className="curriculum-viewer">
+            <div className="curriculum-viewer-header">
+              <span><i className="status-dot" /> Vista previa del documento</span>
+              <small>Google Drive · PDF</small>
+            </div>
+            <iframe
+              className="curriculum-iframe"
+              src={cvPreviewUrl}
+              title="Vista previa del currículum de Rider Manrique"
+              loading="lazy"
+              allow="fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <p className="curriculum-note">
+            Si la descarga directa no está disponible, abrí el CV completo y descargalo desde Google Drive.
+          </p>
+        </section>
+
+        <section className="contact-section" id="contacto">
+          <div className="section-wrap contact-grid">
+            <div className="contact-copy">
+              <div className="section-kicker">07 / Contacto</div>
+              <h2>¿Trabajamos<br /><span>juntos?</span></h2>
+              <p>Estoy abierto a nuevas oportunidades laborales, proyectos colaborativos y desafíos profesionales en desarrollo de software.</p>
+              <div className="contact-links">
+                <a href="mailto:ridermc@gmail.com"><span className="contact-link-icon">@</span><span><small>Correo electrónico</small><strong>ridermc@gmail.com</strong></span><Arrow /></a>
+                <a href={linkedInUrl} target="_blank" rel="noopener noreferrer"><span className="contact-link-icon">in</span><span><small>LinkedIn</small><strong>Perfil profesional</strong></span><Arrow /></a>
+                <a href={githubUrl} target="_blank" rel="noopener noreferrer"><span className="contact-link-icon"><SocialIcon type="github" /></span><span><small>GitHub</small><strong>@ridermanriquecueto</strong></span><Arrow /></a>
+              </div>
+            </div>
+            <form className="contact-form" onSubmit={handleSubmit}>
+              <h3>Enviame un mensaje</h3>
+              <p>Al enviar, se abrirá tu cliente de correo con el mensaje preparado.</p>
+              <label htmlFor="nombre">Nombre<input id="nombre" name="nombre" autoComplete="name" placeholder="Tu nombre" required /></label>
+              <label htmlFor="email">Correo electrónico<input id="email" name="email" type="email" autoComplete="email" placeholder="tu@email.com" required /></label>
+              <label htmlFor="asunto">Asunto<input id="asunto" name="asunto" placeholder="Motivo de contacto" required /></label>
+              <label htmlFor="mensaje">Mensaje<textarea id="mensaje" name="mensaje" rows="4" placeholder="Contame sobre tu propuesta..." required /></label>
+              <button className="button button-primary" type="submit">Enviar mensaje <Arrow /></button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer">
+        <div className="section-wrap footer-inner">
+          <a className="brand" href="#inicio"><span className="brand-mark">RM</span><span>rider<span className="brand-accent">.</span>dev</span></a>
+          <p>Analista de Sistemas · Backend Developer Junior · La Plata, Buenos Aires</p>
+          <div className="footer-socials">
+            <a href={githubUrl} target="_blank" rel="noopener noreferrer">GitHub <Arrow /></a>
+            <a href={linkedInUrl} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow /></a>
+          </div>
+          <small>© {new Date().getFullYear()} Rider Manrique</small>
+        </div>
+      </footer>
+
+      <button
+        className={`back-to-top${showBackToTop ? ' is-visible' : ''}`}
+        type="button"
+        aria-label="Volver arriba"
+        onClick={handleBackToTop}
+      >
+        ↑
+      </button>
+    </div>
+  )
 }
