@@ -92,11 +92,14 @@ section[id] { scroll-margin-top: 105px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 750; letter-spacing: -.04em; }
 .brand-mark { display: grid; width: 35px; height: 35px; place-items: center; border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); font: 700 11px var(--mono); letter-spacing: -.12em; }
 .brand-accent { color: var(--accent); }
+.site-header .brand { gap: 9px; font-size: 15px; letter-spacing: -.035em; white-space: nowrap; }
+.site-header .brand-mark { display: block; width: 38px; height: 38px; border: 0; border-radius: 0; color: var(--text); transition: transform .2s ease; }
+.site-header .brand-name { transition: color .2s ease; }
+.site-header .brand:hover .brand-mark { transform: translateY(-1px) scale(1.04); }
+.site-header .brand:hover .brand-name { color: var(--accent); }
 #primary-navigation { display: flex; align-items: center; gap: clamp(12px, 2vw, 25px); color: var(--muted); font-size: 12px; }
-#primary-navigation > a:not(.nav-cv) { transition: color .2s ease; }
-#primary-navigation > a:not(.nav-cv):hover { color: var(--accent); }
-.nav-cv { padding: 8px 11px; border: 1px solid rgba(115, 230, 188, .45); border-radius: 8px; color: var(--accent-strong); font-weight: 650; }
-.nav-cv span { padding-left: 4px; }
+#primary-navigation > a { transition: color .2s ease; }
+#primary-navigation > a:hover { color: var(--accent); }
 .theme-toggle {
   display: inline-flex;
   min-height: 34px;
@@ -131,7 +134,7 @@ section[id] { scroll-margin-top: 105px; }
   text-transform: uppercase;
 }
 .status-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 13px var(--accent); }
-.hero h1 { margin: 23px 0 17px; font-size: clamp(64px, 8.5vw, 108px); font-weight: 720; letter-spacing: -.085em; line-height: .94; }
+.hero h1 { margin: 23px 0 17px; font-size: clamp(54px, 7vw, 88px); font-weight: 720; letter-spacing: -.085em; line-height: .94; }
 .hero h1 span, h2 span { color: var(--accent); }
 .hero-role { margin: 0 0 10px; color: var(--text); font-size: clamp(17px, 2vw, 22px); font-weight: 650; letter-spacing: -.035em; }
 .hero-role span { color: var(--accent); }
@@ -284,7 +287,7 @@ section[id] { scroll-margin-top: 105px; }
 .featured-metrics strong { color: var(--accent); font: 18px var(--mono); }
 .featured-metrics small { margin-top: 3px; color: var(--muted); font-size: 9px; }
 
-.education-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-top: 16px; }
+.education-heading { margin-top: 16px; }
 .education-list { margin-top: 38px; border-top: 1px solid var(--border); }
 .education-item { display: grid; grid-template-columns: 135px 1fr auto; gap: 23px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--border); }
 .education-year { color: var(--accent); font: 11px var(--mono); }
@@ -369,8 +372,7 @@ section[id] { scroll-margin-top: 105px; }
   .menu-toggle span { width: 17px; height: 1.5px; border-radius: 2px; background: var(--text); }
   #primary-navigation { position: absolute; top: calc(100% + 9px); right: 0; left: 0; display: none; align-items: stretch; gap: 4px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); box-shadow: 0 18px 45px rgba(0, 0, 0, .3); }
   #primary-navigation.is-open { display: flex; flex-direction: column; }
-  #primary-navigation > a:not(.nav-cv) { padding: 9px 8px; }
-  .nav-cv { margin-top: 5px; text-align: center; }
+  #primary-navigation > a { padding: 9px 8px; }
   .theme-toggle { justify-content: center; margin-top: 5px; }
   .hero { min-height: auto; grid-template-columns: 1fr; gap: 35px; padding-top: 145px; padding-bottom: 70px; }
   .hero-copy { max-width: 680px; }
@@ -390,7 +392,7 @@ section[id] { scroll-margin-top: 105px; }
   .section-wrap { width: calc(100% - 36px); }
   .site-header { width: calc(100% - 24px); }
   .hero { padding-top: 128px; }
-  .hero h1 { font-size: clamp(58px, 16vw, 78px); }
+  .hero h1 { font-size: clamp(40px, 11vw, 58px); }
   .hero-role { max-width: 360px; font-size: 16px; }
   .hero-specialization { font-size: 10px; }
   .hero-description { font-size: 15px; }
@@ -428,7 +430,6 @@ section[id] { scroll-margin-top: 105px; }
   .featured-metrics strong { font-size: 15px; }
   .featured-metrics small { font-size: 8px; }
   .education-heading, .certifications-heading { display: block; }
-  .education-heading .button { margin-top: 21px; }
   .curriculum-heading { display: block; }
   .curriculum-actions { flex-direction: column; align-items: stretch; margin-top: 22px; }
   .curriculum-viewer { margin-top: 24px; border-radius: 10px; }

@@ -21,7 +21,6 @@ import bootstrapLogo from '../img/boostrap.jfif'
 
 const cvUrl = 'https://drive.google.com/file/d/19qPFqmzkky8-eCKnoIogg9KpHGRautDI/view?usp=drive_link'
 const cvPreviewUrl = 'https://drive.google.com/file/d/19qPFqmzkky8-eCKnoIogg9KpHGRautDI/preview'
-const cvDownloadUrl = 'https://drive.google.com/uc?export=download&id=19qPFqmzkky8-eCKnoIogg9KpHGRautDI'
 const githubUrl = 'https://github.com/ridermanriquecueto'
 const linkedInUrl = 'https://linkedin.com/in/rider-manrique/'
 
@@ -41,12 +40,11 @@ const projects = [
   },
   {
     number: '01',
-    type: 'Plataforma integral',
+    type: 'Plataforma web · Proyecto colaborativo',
     title: 'TalentCircle',
-    description: 'Monitoreo de comunidades tecnológicas, análisis de rendimiento semanal y generación de contenido con Inteligencia Artificial.',
-    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Gemini API', 'React'],
+    description: 'Plataforma web orientada al monitoreo de comunidades tecnológicas, centralización de métricas de rendimiento y generación de borradores de contenido mediante inteligencia artificial con Gemini API.',
+    technologies: ['Java', 'Spring Boot', 'REST API', 'PostgreSQL', 'Gemini API'],
     link: 'https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development',
-    featured: true,
   },
   {
     number: '02',
@@ -117,12 +115,7 @@ const skillGroups = [
   {
     label: 'Backend',
     description: 'Aplicaciones, servicios y lógica de negocio.',
-    items: ['Java 21', 'Spring Boot', 'Spring Data JPA', 'Spring Security', 'Python', 'Django', 'Flask', 'Node.js', 'Micronaut', 'Go', 'APIs REST'],
-  },
-  {
-    label: 'Frontend',
-    description: 'Interfaces web y experiencia de usuario.',
-    items: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'],
+    items: ['Java', 'Spring Boot', 'Spring Data JPA', 'Spring Security', 'JWT', 'APIs REST'],
   },
   {
     label: 'Bases de datos',
@@ -130,14 +123,14 @@ const skillGroups = [
     items: ['PostgreSQL', 'MySQL', 'SQLite'],
   },
   {
-    label: 'Herramientas',
-    description: 'Flujo de trabajo, calidad y despliegue.',
-    items: ['Git', 'GitHub', 'Docker', 'Maven', 'Postman', 'Jira', 'Render', 'VS Code', 'IntelliJ IDEA'],
+    label: 'Desarrollo complementario',
+    description: 'Tecnologías adicionales para desarrollo de aplicaciones.',
+    items: ['Python', 'Django', 'Flask', 'React', 'JavaScript'],
   },
   {
-    label: 'Integraciones',
-    description: 'Servicios y capacidades conectadas.',
-    items: ['APIs REST', 'Google Maps API', 'Gemini AI'],
+    label: 'Herramientas',
+    description: 'Flujo de trabajo, calidad y despliegue.',
+    items: ['Git', 'GitHub', 'Docker', 'Render', 'Postman', 'Maven', 'Jira'],
   },
 ]
 
@@ -194,44 +187,44 @@ const certificationGroups = [
 const featuredProjects = [
   {
     number: '01',
-    label: 'TalentCircle · Plataforma integral',
-    title: <>TalentCircle:<br /><span>datos que activan.</span></>,
-    description: 'Plataforma web para automatizar el monitoreo de comunidades tecnológicas, centralizar datos de rendimiento y generar borradores de contenido optimizados mediante Gemini API.',
-    details: 'Desarrollado con metodología Scrum. Mi rol combinó Project Management y Backend Development.',
-    technologies: ['Spring Boot', 'REST API', 'PostgreSQL', 'Gemini API'],
-    metrics: [['IA', 'contenido asistido'], ['API', 'arquitectura REST'], ['MVP', 'listo para producción']],
+    label: 'TalentCircle · Gestión de comunidades tecnológicas',
+    title: <>TalentCircle:<br /><span>análisis de comunidades.</span></>,
+    description: 'Plataforma web orientada al monitoreo de comunidades tecnológicas, centralización de métricas de rendimiento y generación de borradores de contenido mediante inteligencia artificial con Gemini API.',
+    details: 'Participé en el desarrollo bajo metodología Scrum, combinando tareas de Project Management y Backend Development. Colaboré en la organización del trabajo del equipo y en el desarrollo de servicios e integración de tecnologías.',
+    technologies: ['Java', 'Spring Boot', 'REST API', 'PostgreSQL', 'Gemini API'],
+    metrics: [['IA', 'Gemini API'], ['API', 'servicios REST'], ['SCRUM', 'trabajo en equipo']],
     link: 'https://github.com/ridermanriquecueto/S04-26-Equipo-22-Web-App-Development',
     linkLabel: 'GitHub',
   },
   {
     number: '02',
-    label: 'CAPACIA · Infrastructure & PDF API',
-    title: <>CAPACIA:<br /><span>infraestructura con datos.</span></>,
-    description: 'Aplicación para la industria de Data Centers con reporte de industria, calculadora de estimación y benchmark de madurez.',
+    label: 'CAPACIA · Análisis para Data Centers',
+    title: <>CAPACIA:<br /><span>análisis para Data Centers.</span></>,
+    description: 'Aplicación orientada al sector de Data Centers que integra información de la industria, herramientas de estimación y análisis comparativo de madurez.',
     details: [
-      'Backend Developer en Java, Spring Boot y PostgreSQL.',
-      'Desarrollo de APIs REST, lógica de negocio y generación de reportes institucionales en PDF.',
-      'Configuración del backend en Render, variables de entorno y conexión con la base de datos en producción.',
+      'Participé como Backend Developer, trabajando con Java, Spring Boot y PostgreSQL.',
+      'Desarrollé servicios REST, lógica de negocio y funcionalidades para generar reportes institucionales en PDF.',
+      'Colaboré en la configuración y despliegue del backend en Render, incluyendo variables de entorno y conexión con la base de datos.',
     ],
-    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'Render'],
-    metrics: [['PDF', 'reportes automáticos'], ['API', 'servicios REST'], ['MVP', 'en producción']],
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'REST API', 'Render', 'Generación de PDF'],
+    metrics: [['PDF', 'reportes institucionales'], ['API', 'servicios REST'], ['DEPLOY', 'Render']],
     link: 'https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72',
     linkLabel: 'GitHub',
     live: 'https://lnkd.in/d84X2xpR',
-    liveLabel: 'MVP',
+    liveLabel: 'Ver MVP',
   },
   {
     number: '03',
-    label: 'No Country · Panel de Datos Públicos · App BiT B2G',
-    title: <>App BiT:<br /><span>datos públicos, mejor visión.</span></>,
-    description: 'Aplicación de Business Intelligence y GovTech orientada al análisis de infraestructura, procesamiento de datos públicos y generación de reportes institucionales.',
+    label: 'App BiT · Business Intelligence y GovTech',
+    title: <>App BiT:<br /><span>análisis de datos públicos.</span></>,
+    description: 'Aplicación GovTech orientada al análisis de infraestructura, procesamiento de datos públicos y generación de reportes institucionales para facilitar la interpretación de información.',
     details: [
-      'Backend Developer e integración de datos en la simulación No Country S06-26-Equipo 72.',
-      'Conexión y procesamiento de datasets públicos, desarrollo de endpoints y lógica de backend.',
-      'Colaboración con Backend, Frontend, QA y Project Management bajo Scrum.',
+      'Participé como Backend Developer en el equipo de desarrollo de la simulación No Country S06-26-Equipo 72.',
+      'Trabajé en la integración y procesamiento de datasets públicos, desarrollo de endpoints y lógica de backend.',
+      'Colaboré con Backend, Frontend, QA y Project Management utilizando metodología Scrum.',
     ],
-    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'REST API'],
-    metrics: [['DATA', 'datasets públicos'], ['API', 'integración REST'], ['B2G', 'GovTech & BI']],
+    technologies: ['Java', 'Spring Boot', 'PostgreSQL', 'REST API', 'Integración de datos', 'Business Intelligence'],
+    metrics: [['DATA', 'datasets públicos'], ['API', 'servicios REST'], ['BI', 'análisis de datos']],
     link: 'https://github.com/No-Country-simulation/S06-26-NC-EQUIPO--72',
     linkLabel: 'GitHub',
     live: 'https://www.youtube.com/watch?v=6J1Fv5hbul0',
@@ -242,11 +235,10 @@ const featuredProjects = [
 
 const navItems = [
   ['Inicio', 'inicio'],
-  ['Sobre mí', 'sobre-mi'],
-  ['Tecnologías', 'skills'],
   ['Proyectos', 'proyectos'],
+  ['Tecnologías', 'skills'],
+  ['Sobre mí', 'sobre-mi'],
   ['Educación', 'formacion'],
-  ['Currículum', 'curriculum'],
   ['Contacto', 'contacto'],
 ]
 
@@ -438,8 +430,11 @@ export default function App() {
     <div className="site-shell" data-theme={theme}>
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Rider Manrique, inicio">
-          <span className="brand-mark">RM</span>
-          <span>rider<span className="brand-accent">.</span>dev</span>
+          <svg className="brand-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+            <path d="M4 29V13l13 12 13-12v16" fill="none" stroke="var(--accent)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4" />
+            <path d="M11 29V7h8a6 6 0 0 1 0 12h-8m7 0 9 10" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.4" />
+          </svg>
+          <span className="brand-name">Rider Manrique</span>
         </a>
         <button
           className="menu-toggle"
@@ -455,9 +450,6 @@ export default function App() {
           {navItems.map(([label, id]) => (
             <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>
           ))}
-          <a className="nav-cv" href={cvUrl} target="_blank" rel="noopener noreferrer">
-            Descargar CV <span aria-hidden="true">↓</span>
-          </a>
           <button
             className="theme-toggle"
             type="button"
@@ -474,12 +466,12 @@ export default function App() {
       <main>
         <section className="hero section-wrap" id="inicio">
           <div className="hero-copy">
-            <p className="eyebrow"><span className="status-dot" /> Abierto a nuevas oportunidades</p>
-            <h1>Rider<br /><span>Manrique</span></h1>
-            <p className="hero-role">Analista de Sistemas <span>|</span> Backend Developer Junior</p>
-            <p className="hero-specialization">Java <i>·</i> Spring Boot <i>·</i> Python <i>·</i> REST APIs <i>·</i> PostgreSQL</p>
+            <p className="eyebrow"><span className="status-dot" /> Analista de Sistemas · Backend Developer</p>
+            <h1 aria-label="Desarrollador Backend | Java & Spring Boot">Desarrollador<br /><span>Backend</span></h1>
+            <p className="hero-role">Java & Spring Boot</p>
+            <p className="hero-specialization">Construyendo soluciones, desarrollando APIs e integrando sistemas.</p>
             <p className="hero-description">
-              Desarrollo soluciones de software, construyendo aplicaciones y APIs orientadas al backend.
+              Soy Analista de Sistemas graduado, orientado al desarrollo Backend, con experiencia práctica en diversos proyectos colaborativos de No Country. He participado en equipos de desarrollo bajo metodología Scrum, trabajando en la construcción de aplicaciones, servicios Backend e integración de tecnologías. Mi enfoque principal está en Java y Spring Boot, con conocimientos de Python, APIs REST, bases de datos SQL y desarrollo Full Stack.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#proyectos">Ver mis proyectos <Arrow /></a>
@@ -509,37 +501,28 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section-wrap about-section" id="sobre-mi">
-          <div className="section-kicker">01 / Sobre mí</div>
-          <div className="about-grid">
-            <div>
-              <h2>Backend con<br /><span>visión de sistema.</span></h2>
-              <p className="lead">
-                Soy Analista de Sistemas, orientado al desarrollo Backend, con experiencia práctica en proyectos académicos, freelance y colaborativos.
-              </p>
+        <section className="projects-area" id="proyectos">
+          <div className="section-wrap projects-section">
+            <div className="section-heading">
+              <div>
+                <div className="section-kicker">01 / Proyectos</div>
+                <h2>Proyectos reales,<br /><span>soluciones concretas.</span></h2>
+              </div>
+              <p>Experiencias de desarrollo individuales y colaborativas. RepuSense, el proyecto más reciente, abre la lista.</p>
             </div>
-            <div className="about-copy">
-              <p>
-                Trabajo con Java y Spring Boot en el desarrollo de aplicaciones y APIs REST, además de contar con conocimientos en Python, bases de datos y tecnologías frontend.
-              </p>
-              <p>
-                He participado en proyectos colaborativos utilizando metodologías ágiles como Scrum, trabajando tanto en frontend como en backend. Mi objetivo es seguir creciendo profesionalmente como Backend Developer, aportando conocimientos técnicos, capacidad de análisis y compromiso con el trabajo en equipo.
-              </p>
+            <div className="projects-grid">
+              {projects.map((project) => <ProjectCard key={project.title} project={project} />)}
             </div>
           </div>
-          <div className="strength-grid">
-            {[
-              ['01', 'Análisis', 'Análisis y resolución de problemas.'],
-              ['02', 'APIs REST', 'Diseño e integración de servicios backend.'],
-              ['03', 'Java + Spring', 'Desarrollo de lógica y aplicaciones backend.'],
-              ['04', 'Datos', 'Integración con bases de datos relacionales.'],
-              ['05', 'Scrum', 'Trabajo colaborativo en equipos ágiles.'],
-              ['06', 'Full Stack', 'Conocimientos de frontend y backend.'],
-            ].map(([number, title, description]) => (
-              <article className="strength-card" key={number}>
-                <span>{number}</span><h3>{title}</h3><p>{description}</p>
-              </article>
-            ))}
+
+          <div className="featured-section" id="destacado">
+            <div className="section-wrap">
+              <div className="section-kicker">01 / Experiencia en proyectos colaborativos</div>
+              <h2 className="featured-heading">Construcción en equipo,<br /><span>de la idea a la solución.</span></h2>
+              <div className="featured-projects">
+                {featuredProjects.map((project) => <FeaturedProject key={project.number} project={project} />)}
+              </div>
+            </div>
           </div>
         </section>
 
@@ -567,36 +550,44 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section-wrap projects-section" id="proyectos">
-          <div className="section-heading">
+        <section className="section-wrap about-section" id="sobre-mi">
+          <div className="section-kicker">03 / Sobre mí</div>
+          <div className="about-grid">
             <div>
-              <div className="section-kicker">03 / Proyectos</div>
-              <h2>Proyectos reales,<br /><span>soluciones concretas.</span></h2>
+              <h2>Backend con<br /><span>visión de sistema.</span></h2>
+              <p className="lead">
+                Soy Analista de Sistemas graduado, orientado al desarrollo Backend, con experiencia práctica en proyectos colaborativos de No Country.
+              </p>
             </div>
-            <p>Experiencias de desarrollo individuales y colaborativas. RepuSense, el proyecto más reciente, abre la lista.</p>
-          </div>
-          <div className="projects-grid">
-            {projects.map((project) => <ProjectCard key={project.title} project={project} />)}
-          </div>
-        </section>
-
-        <section className="featured-section" id="destacado">
-          <div className="section-wrap">
-            <div className="section-kicker">04 / Experiencia en proyectos colaborativos</div>
-            <h2 className="featured-heading">Construcción en equipo,<br /><span>de la idea a la solución.</span></h2>
-            <div className="featured-projects">
-              {featuredProjects.map((project) => <FeaturedProject key={project.number} project={project} />)}
+            <div className="about-copy">
+              <p>
+                Mi enfoque principal está en Java y Spring Boot, con conocimientos de Python, APIs REST, bases de datos SQL y desarrollo Full Stack.
+              </p>
+              <p>
+                He participado en equipos de desarrollo bajo metodología Scrum, trabajando en la construcción de aplicaciones, servicios Backend e integración de tecnologías.
+              </p>
             </div>
+          </div>
+          <div className="strength-grid">
+            {[
+              ['01', 'Análisis', 'Análisis y resolución de problemas.'],
+              ['02', 'APIs REST', 'Diseño e integración de servicios backend.'],
+              ['03', 'Java + Spring', 'Desarrollo de lógica y aplicaciones backend.'],
+              ['04', 'Datos', 'Integración con bases de datos relacionales.'],
+              ['05', 'Scrum', 'Trabajo colaborativo en equipos ágiles.'],
+              ['06', 'Full Stack', 'Conocimientos de frontend y backend.'],
+            ].map(([number, title, description]) => (
+              <article className="strength-card" key={number}>
+                <span>{number}</span><h3>{title}</h3><p>{description}</p>
+              </article>
+            ))}
           </div>
         </section>
 
         <section className="section-wrap education-section" id="formacion">
-          <div className="section-kicker">05 / Formación</div>
+          <div className="section-kicker">04 / Formación</div>
           <div className="education-heading">
             <h2>Formación y<br /><span>aprendizaje continuo.</span></h2>
-            <a className="button button-ghost" href={cvUrl} target="_blank" rel="noopener noreferrer">
-              Descargar CV en PDF <Arrow />
-            </a>
           </div>
           <div className="education-list">
             <article className="education-item">
@@ -604,7 +595,7 @@ export default function App() {
               <div>
                 <h3>Técnico Superior en Análisis de Sistemas</h3>
                 <p>Instituto Superior de Formación Docente y Técnica N.º 210</p>
-                <small>Graduado en 2024. Formación en análisis, diseño y desarrollo de sistemas.</small>
+                <small>Graduado en 2024. Formación en análisis, diseño y desarrollo de sistemas, programación, bases de datos y desarrollo de soluciones informáticas.</small>
               </div>
               <span className="education-status">Graduado</span>
             </article>
@@ -645,18 +636,15 @@ export default function App() {
         </section>
 
         <section className="section-wrap curriculum-section" id="curriculum">
-          <div className="section-kicker">06 / Currículum</div>
+          <div className="section-kicker">05 / Currículum</div>
           <div className="curriculum-heading">
             <div>
-              <h2>Mi perfil<br /><span>profesional.</span></h2>
-              <p>Experiencia, formación y tecnologías en un solo lugar.</p>
+              <h2>Mi perfil<br /><span>profesional</span></h2>
+              <p>Experiencia práctica, formación académica y conocimientos técnicos en desarrollo de software.</p>
             </div>
             <div className="curriculum-actions">
               <a className="button button-primary" href={cvUrl} target="_blank" rel="noopener noreferrer">
-                VER CV COMPLETO <Arrow />
-              </a>
-              <a className="button button-ghost" href={cvDownloadUrl} target="_blank" rel="noopener noreferrer">
-                DESCARGAR CV <span aria-hidden="true">↓</span>
+                Abrir CV en Google Drive <Arrow />
               </a>
             </div>
           </div>
@@ -675,16 +663,16 @@ export default function App() {
             />
           </div>
           <p className="curriculum-note">
-            Si la descarga directa no está disponible, abrí el CV completo y descargalo desde Google Drive.
+            Podés abrir el documento en Google Drive o descargarlo desde el botón de la presentación principal.
           </p>
         </section>
 
         <section className="contact-section" id="contacto">
           <div className="section-wrap contact-grid">
             <div className="contact-copy">
-              <div className="section-kicker">07 / Contacto</div>
-              <h2>¿Trabajamos<br /><span>juntos?</span></h2>
-              <p>Estoy abierto a nuevas oportunidades laborales, proyectos colaborativos y desafíos profesionales en desarrollo de software.</p>
+              <div className="section-kicker">06 / Contacto</div>
+              <h2>Conectemos y<br /><span>construyamos soluciones.</span></h2>
+              <p>Estoy abierto a nuevas oportunidades profesionales, proyectos colaborativos y desafíos relacionados con el desarrollo de software.</p>
               <div className="contact-links">
                 <a href="mailto:ridermc@gmail.com"><span className="contact-link-icon">@</span><span><small>Correo electrónico</small><strong>ridermc@gmail.com</strong></span><Arrow /></a>
                 <a href={linkedInUrl} target="_blank" rel="noopener noreferrer"><span className="contact-link-icon">in</span><span><small>LinkedIn</small><strong>Perfil profesional</strong></span><Arrow /></a>
@@ -707,7 +695,7 @@ export default function App() {
       <footer className="site-footer">
         <div className="section-wrap footer-inner">
           <a className="brand" href="#inicio"><span className="brand-mark">RM</span><span>rider<span className="brand-accent">.</span>dev</span></a>
-          <p>Analista de Sistemas · Backend Developer Junior · La Plata, Buenos Aires</p>
+          <p>Analista de Sistemas · Backend Developer · La Plata, Buenos Aires</p>
           <div className="footer-socials">
             <a href={githubUrl} target="_blank" rel="noopener noreferrer">GitHub <Arrow /></a>
             <a href={linkedInUrl} target="_blank" rel="noopener noreferrer">LinkedIn <Arrow /></a>
